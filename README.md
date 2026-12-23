@@ -79,7 +79,7 @@ The runner registers with `ACCESS_TOKEN`, a fine-grained token limited to this
 repository with **Administration: read and write**. It is read at every runner start;
 if it expires, the runner cannot re-register after a restart.
 
-- Current token expires **2026-12-28 15:47 UTC**. `token-expiry.yml` warns 21 days
+- Current token expires **2027-03-23 00:11 UTC** (rotated 2026-12-23). `token-expiry.yml` warns 21 days
   ahead using the date recorded in the workflow.
 - Rotate: create the new token, store it in the operator Keychain, re-encrypt
   `clusters/edge/workloads/ci/runner-secrets.sops.yaml` in homelab-infra, sync
