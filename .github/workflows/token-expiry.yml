@@ -58,7 +58,7 @@ jobs:
       - name: Check runner ACCESS_TOKEN expiry (recorded date)
         if: always()
         env:
-          RUNNER_TOKEN_EXPIRES: "2026-12-28T15:47:29Z"
+          RUNNER_TOKEN_EXPIRES: "2027-03-23T00:11:52Z"
           WARN_DAYS: "21"
         run: |
           set -eu
