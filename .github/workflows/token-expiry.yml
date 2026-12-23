@@ -72,11 +72,12 @@ jobs:
       # homelab-release-state only) lives only in the stage cluster (homelab-infra
       # clusters/stage/applications/slackbot/secrets.sops.yaml) and the owner's Keychain,
       # so its expiry is recorded here by date (read from GitHub's expiry header on
-      # 2026-10-17). Without it /lab release fails. Update the date when rotating.
+      # 2026-12-23, token HOMELAB_SLACKBOT_RELEASE_STATE_TOKEN). Without it
+      # /lab release fails. Update the date when rotating.
       - name: Check Slack bot GITHUB_TOKEN expiry (recorded date)
         if: always()
         env:
-          SLACKBOT_TOKEN_EXPIRES: "2027-01-15T04:20:18Z"
+          SLACKBOT_TOKEN_EXPIRES: "2027-03-23T11:00:38Z"
           WARN_DAYS: "21"
         run: |
           set -eu
